@@ -1,3 +1,10 @@
+## [1.11.451](https://github.com/adobe/helix-onedrive-cli/compare/v1.11.450...v1.11.451) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @adobe/helix-shared-config to v11.4.1 ([#960](https://github.com/adobe/helix-onedrive-cli/issues/960)) ([795b7f8](https://github.com/adobe/helix-onedrive-cli/commit/795b7f829117b836763ad77e86b540268179b1b8))
+
 ## [1.11.450](https://github.com/adobe/helix-onedrive-cli/compare/v1.11.449...v1.11.450) (2026-11-27)
 
 
