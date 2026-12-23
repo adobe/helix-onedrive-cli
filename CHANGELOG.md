@@ -1,3 +1,9 @@
+## [1.11.453](https://github.com/adobe/helix-onedrive-cli/compare/v1.11.452...v1.11.453) (2026-12-23)
+
+### Bug Fixes
+
+* **deps:** update adobe fixes ([#963](https://github.com/adobe/helix-onedrive-cli/issues/963)) ([34c0dbf](https://github.com/adobe/helix-onedrive-cli/commit/34c0dbf584d2f5767110039dc1f5d034829c0519))
+
 ## [1.11.452](https://github.com/adobe/helix-onedrive-cli/compare/v1.11.451...v1.11.452) (2026-12-18)
 
 
