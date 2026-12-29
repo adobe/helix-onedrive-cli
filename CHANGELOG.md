@@ -1,3 +1,9 @@
+## [1.11.454](https://github.com/adobe/helix-onedrive-cli/compare/v1.11.453...v1.11.454) (2026-12-29)
+
+### Bug Fixes
+
+* **deps:** update dependency yargs to v18.2.1 ([#964](https://github.com/adobe/helix-onedrive-cli/issues/964)) ([b226a06](https://github.com/adobe/helix-onedrive-cli/commit/b226a06215804fb843025839278d38103ab97669))
+
 ## [1.11.453](https://github.com/adobe/helix-onedrive-cli/compare/v1.11.452...v1.11.453) (2026-12-23)
 
 ### Bug Fixes
