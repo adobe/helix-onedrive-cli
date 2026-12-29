@@ -34,7 +34,7 @@
     "express": "5.3.0",
     "fs-extra": "11.4.1",
     "open": "11.0.4",
-    "yargs": "18.2.0"
+    "yargs": "18.2.1"
   },
   "devDependencies": {
     "@adobe/eslint-config-helix": "3.0.36",
